@@ -32,27 +32,27 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-11-14)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,676 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
+- **Stars**: 1,677 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 405 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1602
+- **Releases**: 21 · **Merged PRs**: 410 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 24 | 0 | 0 | 1 | 22 |
-| last60d | 2026-10-01 | 3 | 39 | 0 | 0 | 1 | 44 |
-| 90d | 2026-09-01 | 3 | 48 | 0 | 0 | 1 | 54 |
-| last180d | 2026-06-03 | 5 | 100 | 1 | 0 | 3 | 106 |
-| 360d | 2025-12-05 | 7 | 196 | 1 | 5 | 5 | 463 |
-| last720d | 2024-12-10 | 21 | 405 | 1 | 114 | 16 | 1602 |
+| 30d | 2026-11-01 | 1 | 29 | 0 | 0 | 1 | 27 |
+| last60d | 2026-10-02 | 3 | 44 | 0 | 0 | 1 | 49 |
+| 90d | 2026-09-02 | 3 | 53 | 0 | 0 | 1 | 59 |
+| last180d | 2026-06-04 | 5 | 103 | 1 | 0 | 2 | 111 |
+| 360d | 2025-12-06 | 7 | 201 | 1 | 5 | 5 | 468 |
+| last720d | 2024-12-11 | 21 | 410 | 1 | 114 | 16 | 1612 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:14:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:36:17Z._
