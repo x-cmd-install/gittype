@@ -32,27 +32,27 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-11-14)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-04
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,679 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
+- **Stars**: 1,680 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 410 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1612
+- **Releases**: 21 · **Merged PRs**: 411 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1614
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 26 | 0 | 0 | 1 | 27 |
-| last60d | 2026-10-05 | 3 | 43 | 0 | 0 | 1 | 49 |
-| 90d | 2026-09-05 | 3 | 52 | 0 | 0 | 1 | 59 |
-| last180d | 2026-06-07 | 5 | 100 | 1 | 0 | 2 | 111 |
-| 360d | 2025-12-09 | 7 | 198 | 1 | 5 | 5 | 468 |
-| last720d | 2024-12-14 | 21 | 410 | 1 | 114 | 16 | 1612 |
+| 30d | 2026-11-05 | 1 | 26 | 0 | 0 | 1 | 28 |
+| last60d | 2026-10-06 | 3 | 41 | 0 | 0 | 1 | 50 |
+| 90d | 2026-09-06 | 3 | 53 | 0 | 0 | 1 | 60 |
+| last180d | 2026-06-08 | 5 | 101 | 1 | 0 | 2 | 112 |
+| 360d | 2025-12-10 | 7 | 199 | 1 | 5 | 5 | 469 |
+| last720d | 2024-12-15 | 21 | 411 | 1 | 114 | 16 | 1614 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:52:53Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:54:35Z._
