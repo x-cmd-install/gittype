@@ -47,12 +47,12 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 26 | 0 | 0 | 1 | 28 |
-| last60d | 2026-10-06 | 3 | 41 | 0 | 0 | 1 | 50 |
-| 90d | 2026-09-06 | 3 | 53 | 0 | 0 | 1 | 60 |
-| last180d | 2026-06-08 | 5 | 101 | 1 | 0 | 2 | 112 |
-| 360d | 2025-12-10 | 7 | 199 | 1 | 5 | 5 | 469 |
-| last720d | 2024-12-15 | 21 | 411 | 1 | 114 | 16 | 1614 |
+| 30d | 2026-11-06 | 1 | 26 | 0 | 0 | 1 | 24 |
+| last60d | 2026-10-07 | 3 | 40 | 0 | 0 | 1 | 42 |
+| 90d | 2026-09-07 | 3 | 52 | 0 | 0 | 1 | 58 |
+| last180d | 2026-06-09 | 5 | 99 | 1 | 0 | 2 | 109 |
+| 360d | 2025-12-11 | 7 | 199 | 1 | 5 | 5 | 463 |
+| last720d | 2024-12-16 | 21 | 411 | 1 | 114 | 16 | 1614 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:54:35Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:05Z._
