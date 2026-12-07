@@ -47,6 +47,17 @@
     - 2210227279@qq.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: gittype
+  visiblename: gittype
+  version: 0.10.3
+  origversion: null
+  status: outdated
+  summary: CLI code-typing game that turns your source code into typing challenges
+  maintainers:
+    - 2210227279@qq.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gittype
   visiblename: gittype
