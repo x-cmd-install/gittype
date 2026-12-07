@@ -47,12 +47,12 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 26 | 0 | 0 | 1 | 24 |
-| last60d | 2026-10-07 | 3 | 40 | 0 | 0 | 1 | 42 |
-| 90d | 2026-09-07 | 3 | 52 | 0 | 0 | 1 | 58 |
-| last180d | 2026-06-09 | 5 | 99 | 1 | 0 | 2 | 109 |
-| 360d | 2025-12-11 | 7 | 199 | 1 | 5 | 5 | 463 |
-| last720d | 2024-12-16 | 21 | 411 | 1 | 114 | 16 | 1614 |
+| 30d | 2026-11-07 | 1 | 26 | 0 | 0 | 1 | 24 |
+| last60d | 2026-10-08 | 3 | 40 | 0 | 0 | 1 | 42 |
+| 90d | 2026-09-08 | 3 | 52 | 0 | 0 | 1 | 58 |
+| last180d | 2026-06-10 | 5 | 99 | 1 | 0 | 2 | 109 |
+| 360d | 2025-12-12 | 7 | 199 | 1 | 5 | 5 | 463 |
+| last720d | 2024-12-17 | 21 | 411 | 1 | 114 | 16 | 1614 |
 
 ## Release assets
 
@@ -64,6 +64,15 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 | [gittype-v0.10.5-x86_64-pc-windows-msvc.zip](https://github.com/unhappychoice/gittype/releases/download/v0.10.5/gittype-v0.10.5-x86_64-pc-windows-msvc.zip) | 9.3 MiB | `native/win/x64` |
 | [gittype-v0.10.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/unhappychoice/gittype/releases/download/v0.10.5/gittype-v0.10.5-x86_64-unknown-linux-gnu.tar.gz) | 10.3 MiB | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/gittype). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.10.5` | ✅ latest |
+| Nix unstable | `0.10.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gittype` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +82,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:05Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:28:57Z._
