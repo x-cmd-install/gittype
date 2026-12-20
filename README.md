@@ -32,27 +32,27 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-11-14)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-19
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,690 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
+- **Stars**: 1,693 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 419 · **Open PRs**: 2 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1631
+- **Releases**: 21 · **Merged PRs**: 420 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1633
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 25 | 1 | 0 | 1 | 25 |
-| last60d | 2026-10-20 | 2 | 43 | 1 | 0 | 1 | 48 |
-| 90d | 2026-09-20 | 3 | 55 | 1 | 0 | 1 | 62 |
-| last180d | 2026-06-22 | 5 | 104 | 2 | 0 | 2 | 115 |
-| 360d | 2025-12-24 | 7 | 201 | 2 | 5 | 5 | 466 |
-| last720d | 2024-12-29 | 21 | 419 | 2 | 114 | 16 | 1631 |
+| 30d | 2026-11-20 | 0 | 24 | 0 | 0 | 1 | 15 |
+| last60d | 2026-10-21 | 2 | 43 | 0 | 0 | 1 | 45 |
+| 90d | 2026-09-21 | 3 | 56 | 0 | 0 | 1 | 62 |
+| last180d | 2026-06-23 | 5 | 105 | 1 | 0 | 2 | 112 |
+| 360d | 2025-12-25 | 7 | 202 | 1 | 5 | 5 | 463 |
+| last720d | 2024-12-30 | 21 | 420 | 1 | 114 | 16 | 1633 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:24:53Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:50:41Z._
