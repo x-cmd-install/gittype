@@ -14,11 +14,11 @@ x install gittype
 
 ## Code insight
 
-Total: **81,437** lines of code across **641** files in the top 5 languages.
+Total: **81,438** lines of code across **641** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 79,997 | 2,543 | 10,804 | 617 |
+| Rust | 79,998 | 2,543 | 10,804 | 617 |
 | Json | 894 | 0 | 0 | 18 |
 | Sh | 320 | 52 | 71 | 3 |
 | Toml | 106 | 0 | 10 | 2 |
@@ -32,27 +32,27 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-11-14)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,693 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
+- **Stars**: 1,692 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 420 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1633
+- **Releases**: 21 · **Merged PRs**: 421 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1636
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 24 | 0 | 0 | 1 | 15 |
-| last60d | 2026-10-22 | 2 | 43 | 0 | 0 | 1 | 45 |
-| 90d | 2026-09-22 | 3 | 56 | 0 | 0 | 1 | 62 |
-| last180d | 2026-06-24 | 5 | 105 | 1 | 0 | 2 | 112 |
-| 360d | 2025-12-26 | 7 | 201 | 1 | 5 | 5 | 463 |
-| last720d | 2024-12-31 | 21 | 420 | 1 | 114 | 16 | 1633 |
+| 30d | 2026-11-22 | 0 | 25 | 0 | 0 | 0 | 17 |
+| last60d | 2026-10-23 | 2 | 44 | 0 | 0 | 1 | 47 |
+| 90d | 2026-09-23 | 3 | 56 | 0 | 0 | 1 | 64 |
+| last180d | 2026-06-25 | 5 | 104 | 1 | 0 | 2 | 114 |
+| 360d | 2025-12-27 | 7 | 202 | 1 | 5 | 5 | 465 |
+| last720d | 2025-01-01 | 21 | 421 | 1 | 114 | 16 | 1636 |
 
 ## Release assets
 
@@ -64,6 +64,15 @@ Total: **81,437** lines of code across **641** files in the top 5 languages.
 | [gittype-v0.10.5-x86_64-pc-windows-msvc.zip](https://github.com/unhappychoice/gittype/releases/download/v0.10.5/gittype-v0.10.5-x86_64-pc-windows-msvc.zip) | 9.3 MiB | `native/win/x64` |
 | [gittype-v0.10.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/unhappychoice/gittype/releases/download/v0.10.5/gittype-v0.10.5-x86_64-unknown-linux-gnu.tar.gz) | 10.3 MiB | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/gittype). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.10.5` | ✅ latest |
+| Nix unstable | `0.10.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gittype` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +82,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:43:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:36:49Z._
