@@ -79,3 +79,27 @@
   summary: CLI code-typing game that turns your source code into typing challenges
   maintainers:
     - akqir24@github.com
+- repo: vaur
+  srcname: gittype
+  binname: gittype
+  visiblename: gittype
+  version: 0.10.1
+  origversion: 0.10.1-1
+  status: outdated
+  summary: Turn your source code into typing challenges
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gittype-bin
+  binname: gittype-bin
+  visiblename: gittype-bin
+  version: 0.10.5
+  origversion: 0.10.5-1
+  status: newest
+  summary: A CLI code-typing game that turns your source code into typing challenges
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
