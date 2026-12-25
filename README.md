@@ -37,22 +37,22 @@ Total: **81,438** lines of code across **641** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,693 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
+- **Stars**: 1,694 · **Forks**: 49 · **Open issues**: 130 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 421 · **Open PRs**: 1 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1636
+- **Releases**: 21 · **Merged PRs**: 421 · **Open PRs**: 2 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1636
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 18 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-25 | 2 | 44 | 0 | 0 | 1 | 47 |
-| 90d | 2026-09-25 | 3 | 56 | 0 | 0 | 1 | 64 |
-| last180d | 2026-06-27 | 5 | 103 | 1 | 0 | 2 | 114 |
-| 360d | 2025-12-29 | 7 | 199 | 1 | 5 | 5 | 465 |
-| last720d | 2025-01-03 | 21 | 421 | 1 | 114 | 16 | 1636 |
+| 30d | 2026-11-25 | 0 | 18 | 1 | 0 | 0 | 17 |
+| last60d | 2026-10-26 | 2 | 42 | 1 | 0 | 1 | 47 |
+| 90d | 2026-09-26 | 3 | 56 | 1 | 0 | 1 | 64 |
+| last180d | 2026-06-28 | 5 | 103 | 2 | 0 | 2 | 114 |
+| 360d | 2025-12-30 | 7 | 199 | 2 | 5 | 5 | 465 |
+| last720d | 2025-01-04 | 21 | 421 | 2 | 114 | 16 | 1636 |
 
 ## Release assets
 
@@ -64,15 +64,6 @@ Total: **81,438** lines of code across **641** files in the top 5 languages.
 | [gittype-v0.10.5-x86_64-pc-windows-msvc.zip](https://github.com/unhappychoice/gittype/releases/download/v0.10.5/gittype-v0.10.5-x86_64-pc-windows-msvc.zip) | 9.3 MiB | `native/win/x64` |
 | [gittype-v0.10.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/unhappychoice/gittype/releases/download/v0.10.5/gittype-v0.10.5-x86_64-unknown-linux-gnu.tar.gz) | 10.3 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/gittype). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.5` | ✅ latest |
-| Nix unstable | `0.10.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gittype` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +73,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:10:04Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:26:00Z._
