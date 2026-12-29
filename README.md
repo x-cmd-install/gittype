@@ -14,11 +14,11 @@ x install gittype
 
 ## Code insight
 
-Total: **81,438** lines of code across **641** files in the top 5 languages.
+Total: **81,442** lines of code across **641** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 79,998 | 2,543 | 10,804 | 617 |
+| Rust | 80,002 | 2,543 | 10,805 | 617 |
 | Json | 894 | 0 | 0 | 18 |
 | Sh | 320 | 52 | 71 | 3 |
 | Toml | 106 | 0 | 10 | 2 |
@@ -32,7 +32,7 @@ Total: **81,438** lines of code across **641** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-11-14)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **81,438** lines of code across **641** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 421 · **Open PRs**: 2 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1636
+- **Releases**: 21 · **Merged PRs**: 423 · **Open PRs**: 5 · **Closed issues**: 114 · **Open issues**: 16 · **Commits**: 1640
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 16 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-29 | 2 | 40 | 1 | 0 | 1 | 40 |
-| 90d | 2026-09-29 | 3 | 55 | 1 | 0 | 1 | 63 |
-| last180d | 2026-07-01 | 5 | 101 | 2 | 0 | 2 | 112 |
-| 360d | 2026-01-02 | 7 | 198 | 2 | 5 | 5 | 461 |
-| last720d | 2025-01-07 | 21 | 421 | 2 | 114 | 16 | 1636 |
+| 30d | 2026-11-29 | 0 | 18 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 42 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-30 | 3 | 57 | 4 | 0 | 1 | 0 |
+| last180d | 2026-07-02 | 5 | 102 | 5 | 0 | 2 | 0 |
+| 360d | 2026-01-03 | 7 | 200 | 5 | 5 | 5 | 0 |
+| last720d | 2025-01-08 | 21 | 423 | 5 | 114 | 16 | 1640 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gittype lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:38:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:17:39Z._
